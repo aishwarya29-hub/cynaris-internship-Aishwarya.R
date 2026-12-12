@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+</head>
+<body>
+    <h1>Student Task Manager</h1>
+
+    <form id="studentForm">
+        <input type="text" id="studentName"
+            placeholder="Enter student name" required>
+
+        <input type="number" id="studentMarks"
+            placeholder="Enter marks" min="0" max="100" required>
+
+        <button type="submit">Add Student</button>
+    </form>
+
+    <h2>Student List</h2>
+
+    <select id="filter">
+        <option value="all">All Students</option>
+        <option value="passed">Passed Students</option>
+        <option value="failed">Failed Students</option>
+    </select>
+
+    <div id="studentList"></div>
+
+    <h2>Class Summary</h2>
+    <p id="summary"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
