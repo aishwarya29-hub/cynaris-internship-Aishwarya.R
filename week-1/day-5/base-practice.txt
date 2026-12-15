@@ -1,0 +1,3 @@
+Git Rebase Base Practice
+
+This is the base branch commit for rebase demonstration.
